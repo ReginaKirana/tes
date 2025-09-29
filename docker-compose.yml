@@ -31,7 +31,7 @@ services:
       MYSQL_USER: pbpuser
       MYSQL_PASSWORD: pbppass
     ports:
-      - "3307:3306"   # expose on host so you can connect from outside
+      - "3308:3306"   # expose on host so you can connect from outside
     volumes:
       - db_data:/var/lib/mysql
 
